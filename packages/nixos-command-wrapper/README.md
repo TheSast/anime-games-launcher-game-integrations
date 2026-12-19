@@ -11,7 +11,7 @@ Add `nixos-command-wrapper` package to your integration package inputs:
 ```json
 {
     "inputs": {
-        "nixos-command-wrapper": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/nixos-command-wrapper/v0/nixos-command-wrapper.luau"
+        "nixos-command-wrapper": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/nixos-command-wrapper/v0/nixos-command-wrapper.luau"
     }
 }
 ```

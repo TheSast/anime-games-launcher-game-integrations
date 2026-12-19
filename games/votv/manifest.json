@@ -11,15 +11,15 @@
         "developer": "EternityDev (MrDrNose)",
         "publisher": "EternityDev (MrDrNose)",
         "images": {
-            "icon": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/icon.png",
-            "poster": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/poster.jpg",
-            "background": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/background.jpg",
+            "icon": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/icon.png",
+            "poster": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/poster.jpg",
+            "background": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/background.jpg",
             "slides": [
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/slide1.jpg",
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/slide2.png",
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/slide3.png",
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/slide4.png",
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/slide5.png"
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/slide1.jpg",
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/slide2.png",
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/slide3.png",
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/slide4.png",
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/slide5.png"
             ]
         },
         "tags": [
@@ -27,7 +27,7 @@
         ]
     },
     "package": {
-        "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/package.json",
+        "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/package.json",
         "output": "integration"
     },
     "maintainers": [

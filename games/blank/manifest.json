@@ -11,11 +11,11 @@
         "developer": "Example developer",
         "publisher": "Example publisher",
         "images": {
-            "icon": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/blank/icon.jpg",
-            "poster": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/blank/poster.jpg",
-            "background": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/blank/background.jpg",
+            "icon": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/blank/icon.jpg",
+            "poster": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/blank/poster.jpg",
+            "background": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/blank/background.jpg",
             "slides": [
-                "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/blank/background.jpg"
+                "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/blank/background.jpg"
             ]
         },
         "tags": [
@@ -23,7 +23,7 @@
         ]
     },
     "package": {
-        "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/blank/package.json",
+        "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/blank/package.json",
         "output": "integration"
     },
     "maintainers": [

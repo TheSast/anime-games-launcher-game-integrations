@@ -2,39 +2,39 @@
     "format": 1,
     "games": [
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/zenless-zone-zero/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/zenless-zone-zero/manifest.json",
             "featured": true
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/genshin-impact/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/genshin-impact/manifest.json",
             "featured": true
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/honkai-star-rail/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/honkai-star-rail/manifest.json",
             "featured": true
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/petit-planet/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/petit-planet/manifest.json",
             "featured": true
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/arknights/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/arknights/manifest.json",
             "featured": true
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/nikke/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/nikke/manifest.json",
             "featured": false
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/votv/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/votv/manifest.json",
             "featured": false
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/mindustry/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/mindustry/manifest.json",
             "featured": false
         },
         {
-            "url": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/games/factorio/manifest.json",
+            "url": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/games/factorio/manifest.json",
             "featured": false
         }
     ]

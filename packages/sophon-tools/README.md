@@ -10,7 +10,7 @@ Add `sophon-tools` package to your integration package inputs:
 ```json
 {
     "inputs": {
-        "sophon-tools": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/sophon-tools/v0/package.json"
+        "sophon-tools": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/sophon-tools/v0/package.json"
     }
 }
 ```

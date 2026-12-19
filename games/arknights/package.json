@@ -1,11 +1,11 @@
 {
     "format": 1,
     "inputs": {
-        "iterable": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/iterable/v0/iterable.luau",
-        "settings": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/settings/v0/settings.luau",
-        "i18n": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/i18n/v0/package.json",
-        "lua-proton": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/lua-proton/v0/package.json",
-        "nixos-command-wrapper": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/nixos-command-wrapper/v0/nixos-command-wrapper.luau",
+        "iterable": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/iterable/v0/iterable.luau",
+        "settings": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/settings/v0/settings.luau",
+        "i18n": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/i18n/v0/package.json",
+        "lua-proton": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/lua-proton/v0/package.json",
+        "nixos-command-wrapper": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/nixos-command-wrapper/v0/nixos-command-wrapper.luau",
         "locales-src": "locales.toml"
     },
     "outputs": {

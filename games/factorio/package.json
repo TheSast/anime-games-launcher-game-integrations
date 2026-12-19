@@ -1,8 +1,8 @@
 {
     "format": 1,
     "inputs": {
-        "i18n": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/i18n/v0/package.json",
-        "settings": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/settings/v0/settings.luau",
+        "i18n": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/i18n/v0/package.json",
+        "settings": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/settings/v0/settings.luau",
         "locales": "locales.toml"
     },
     "outputs": {

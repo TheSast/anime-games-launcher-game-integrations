@@ -10,7 +10,7 @@ Add `lua-proton` package to your integration package inputs:
 ```json
 {
     "inputs": {
-        "lua-proton": "https://raw.githubusercontent.com/an-anime-team/game-integrations/refs/heads/master/packages/lua-proton/v0/package.json"
+        "lua-proton": "https://raw.githubusercontent.com/thesast/anime-games-launcher-game-integrations/refs/heads/custom/packages/lua-proton/v0/package.json"
     }
 }
 ```
